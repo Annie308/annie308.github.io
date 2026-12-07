@@ -1,107 +1,1921 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="format-detection" content="email=no">
-<title>Annie Sun | Mechanical Engineering & Robotics Portfolio</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="format-detection" content="email=no">
+
+    <title>Annie Sun | Mechanical Engineering & Robotics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header><div class="wrap">
-<a class="brand" href="#top">Annie Sun's Portfolio</a>
-<nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
-</div></header>
 
-<main id="top"><div id="home">
-<div class="wrap hero">
-<img class="portrait" src="images/portfolio_profile_pic.jpg" alt="Portrait of Annie Sun">
-<div>
-<h1>Hi, I’m Annie Sun.</h1>
-<p>
-    I’m a Mechanical Engineering student at the University of British Columbia (BASc, expected April 2029). I'm passionate about robotics, PCBs, and mechanical design.
-    I develop mechanical systems, custom PCBs, and simulations through my roles in design teams, personal projects, and in undergraduate research. 
-    I am deeply passionate about the integration of different engineering disciplines.
-    My projects range from designing custom gearboxes, motor controllers, and RF communication systems.
-    These experiences have strengthened my problem-solving skills 
-    and my ability to approach engineering challenges from both
-     mechanical and electrical perspectives.
+    <!-- ==================================================
+         NAVIGATION
+    =================================================== -->
 
-</p>
-<div class="btns">
-<a class="btn main" href="#projects">Projects</a>
-<a class="btn" href="https://www.linkedin.com/in/anniesun154/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-<a class="btn" href="https://github.com/Annie308"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
-<a class="btn" href="files/resume.pdf" download data-dl>Download Resume</a>
-</div>
-</div>
-</div>
+    <header>
+        <div class="wrap">
+
+            <a class="brand" href="#top">
+                Annie Sun's Portfolio
+            </a>
+
+            <nav aria-label="Main">
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#resume">Resume</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
 
 
-<section id="projects"><div class="wrap">
-<h2>Projects</h2>
-<p class="sub">Selected work in robotic mechanisms, motor control, RF electronics, and UAV systems.</p>
-<div class="grid">
-<a class="card" href="#uas"><img class="thumb" src="images/water-cover.jpg" alt="OnShape model of the water container: a wide flat lid on a cylindrical body that tapers to a cone">
-    <h3>4L UAV Water Container</h3><p class="where">UBC UAS Payload</p>
-    <p>Designed a 4L PETG water container with a thermoformed body and a quarter-turn locking lid, iterating on sealing and fit.</p>
-    <ul class="tags">
-        <li>OnShape</li><li>Thermoforming</li><li>3D printing</li></ul>
-        <span class="more">View project</span></a>
-<a class="card" href="#gripper"><img class="thumb" src="images/gripper-cover.jpg" 
-    alt="SolidWorks render of the 3-finger gripper with its fingers spread above the palm base">
-    <h3>3-Finger Gripper</h3>
-    <p class="where">Prime Robotics</p><p>Three-finger robotic gripper with 3D-printed PLA compliant joints and custom IMU sensing PCBs.</p>
-    <ul class="tags"><li>SolidWorks</li><li>STM32</li><li>I2C</li><li>PCB design</li></ul><span class="more">View project</span></a>
-<a class="card" href="#leg"><img class="thumb" src="images/leg-assembly.JPG" 
-    alt="SolidWorks assembly of the 3-DOF robotic leg with three yellow gearbox housings and black links">
-    <h3>Quadruped Robot Leg</h3><p class="where">Personal project</p>
-    <p>3-DOF leg for a 6 kg quadruped, featuring 45:1 planetary-cycloidal gearboxes and MATLAB kinematics models.</p>
-    <ul class="tags"><li>SolidWorks</li><li>Cycloidal drive</li><li>MATLAB</li>
-    </ul><span class="more">View project</span></a>
-<a class="card" href="#esc"><img class="thumb" src="images/esc-3d.jpg" alt="3D render of the motor controller board"><h3>Custom BLDC Motor Controller</h3><p class="where">Personal project, quadruped robot leg</p><p>Custom 6S BLDC motor controller featuring an STM32 MCU, three-phase MOSFET bridge, gate driver, and current sensing; initial PCB ordered.</p><ul class="tags"><li>KiCad</li><li>STM32</li><li>BLDC control</li><li>PCB design</li></ul><span class="more">View project</span></a>
-<a class="card" href="#rocket"><h3>Custom Telemetry Ground Station RF Transceiver</h3> <p class="where">UBC Rocket</p> <p>Developing a custom 4-layer, 915 MHz ground station PCB using an SX1262 transceiver and STM32G0, with antenna diversity support, USB-C power, and an SMA antenna interface.</p><ul class="tags"><li>SX1262</li><li>STM32G0</li><li>915 MHz</li></ul><span class="more">View project</span>
-</a>
-<a class="card" href="#elrs"><h3>2.4 GHz ExpressLRS Receiver</h3><p class="where">UBC UAS Electrical</p>
-    <p>Developing a compact 5 V receiver with adjustable RF transmit power; researching components for a true-diversity RF architecture.</p>
-    <ul class="tags"><li>2.4 GHz RF</li><li>ExpressLRS</li><li>Power management</li></ul><span class="more">View project</span></a>
+    <main id="top">
 
-</div>
-</div></section>
+        <div id="home">
 
-<section id="experience"><div class="wrap"><h2>Experience</h2><p class="sub">Teams and labs where I design and build.</p>
-<article class="exprow"><img class="logo" src="images/ubc-uas-logo.png" alt="UBC Uncrewed Aircraft Systems logo"><div class="exptext"><h3>UBC Uncrewed Aircraft Systems</h3><p class="where">Electrical Member · September 2026 – Present</p><ul><li>Developing a custom 2.4 GHz ExpressLRS receiver, targeting a compact 5 V design with adjustable RF transmit power.</li><li>Researching RF transceivers, antenna interfaces, and power management to define system architecture and select components for a true-diversity design.</li></ul><p class="where second">Payload Member · September 2025 – August 2026</p><ul><li>Designed a 4L PETG water-carrying container, applying thermoforming techniques and evaluating manufacturability.</li><li>Designed a quarter-turn locking mechanism for rapid, secure attachment to the UAV payload frame and simplified assembly.</li><li>Iteratively refined sealing methods, thread geometry, and mechanical tolerances to reduce leakage under dynamic flight conditions.</li></ul><p class="rel">Related projects: <a href="#elrs">2.4 GHz ExpressLRS Receiver</a> · <a href="#uas">4L UAV Water Container</a></p></div></article>
-<article class="exprow"><img class="logo" src="images/ubc-rocket-logo.png" alt="UBC Rocket logo"><div class="exptext"><h3>UBC Rocket</h3><p class="where">Avionics Hardware Member · September 2026 – Present</p><ul><li>Developing a custom 4-layer, 915 MHz telemetry ground station PCB using an SX1262 RF transceiver and STM32G0 microcontroller.</li><li>Designing supporting circuitry for USB-C power input, USB-to-UART communication, 3.3 V regulation, and an SMA antenna interface.</li></ul><p class="rel">Related project: <a href="#rocket">Custom Telemetry Ground Station RF Transceiver</a></p></div></article>
-<article class="exprow nophoto"><div class="exptext"><h3>Prime Robotics</h3><p class="where">Undergraduate Research Student · July 2026 – Present</p><ul><li>Designed a three-finger robotic gripper featuring 3D-printed PLA compliant joints to accommodate variations in object geometry.</li><li>Developed and prototyped custom PCBs integrating inertial measurement units (IMUs) with I2C communication for motion sensing.</li></ul><p class="rel">Related project: <a href="#gripper">3-Finger Gripper</a></p></div></article>
-</div></section>
+            <!-- ==========================================
+                 HOME / INTRODUCTION
+            =========================================== -->
 
-<section id="skills" class="skills"><div class="wrap"><h2>My Skills</h2><p class="sub">A short list of the tools and skills I use in my projects.</p><div class="skills-rule" aria-hidden="true"></div><div class="skills-grid"><div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8" stroke-width="3" stroke-dasharray="2.6 2.6"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="2"/></svg></span><h3>Mechanical Design</h3><p>SolidWorks, Onshape, Fusion 360, Gearbox Design, Mechanical Assembly Design</p></div><div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l3 4h5"/><circle cx="19" cy="11" r="2"/><path d="M3 12h4"/><path d="M3 17h8l3-3h3"/><circle cx="19" cy="14" r="0.01"/><circle cx="3" cy="7" r="0.01"/><circle cx="20" cy="17" r="2"/><path d="M14 17h4"/></svg></span><h3>Electronics &amp; PCB Design</h3><p>KiCad, Altium Designer, Schematic Capture, PCB Layout, Circuit Design</p></div><div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 7 3 12 8 17"/><polyline points="16 7 21 12 16 17"/><line x1="14" y1="5" x2="10" y2="19"/></svg></span><h3>Programming Languages</h3><p>C, C++, Python, MATLAB</p></div><div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><polyline points="7 16 11 11 14 13 20 6"/><polyline points="16 6 20 6 20 10"/></svg></span><h3>Simulation &amp; Analysis</h3><p>MATLAB, LTspice, Forward &amp; Inverse Kinematics, RF Impedance Matching</p></div><div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span><h3>Embedded Systems</h3><p>STM32, STM32CubeIDE, I2C, SPI, UART, Sensor Integration, BLDC Motor Control</p></div><div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><h3>Manufacturing &amp; Prototyping</h3><p>FDM 3D Printing, Thermoforming, Rapid Prototyping, Design for Manufacturability</p></div></div></div></section>
-<section id="resume"><div class="wrap"><h2>Resume</h2><p class="sub">BASc in Mechanical Engineering, University of British Columbia (September 2025 – April 2029, expected).</p><a class="btn main" href="files/resume.pdf" download data-dl>Download Resume</a></div></section>
+            <div class="wrap hero">
 
-<section id="contact"><div class="wrap">
-<h2>Contact</h2>
-<p class="sub">Want to talk about a project or role? Reach out.</p>
-<p style="margin:0 0 20px;font-size:1.15rem;font-weight:500">anniesun5467@email.com</p>
-<div class="btns" style="margin-top:0">
-<a class="btn" href="https://www.linkedin.com/in/anniesun154/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-<a class="btn" href="https://github.com/Annie308"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
-</div>
-</div></section>
-</div>
-<article class="detail" id="uas"><div class="wrap"><a class="back" href="#projects">&larr; All projects</a><h2>4L UAV Water Container</h2>
-    <p class="where">UBC UAS Payload</p><p>For the UBC UAS payload team, I designed a 4L PETG water-carrying container. 
-        I modeled the geometry in Onshape, designed a thermoforming mold, and evaluated how the body could be manufactured 
-        and attached to the UAV payload frame.</p><h3>Lid</h3><p>I designed a 3D-printed quarter-turn locking mechanism for fast, secure assembly. 
-            I iteratively refined the threads, mechanical tolerances, and sealing approach to reduce leakage during dynamic flight conditions.</p><div class="gallery three">
-                <figure><img src="images/water-thermoformed.jpg" alt="Clear thermoformed plastic container, upside down on a metal table"><figcaption>Thermoformed container</figcaption></figure><figure><img src="images/water-mold.jpg" alt="Dark grey thermoforming mold shaped like a cone with a wide flange"><figcaption>Thermoforming mold</figcaption></figure><figure><img src="images/water-lid.jpg" alt="Two black 3D printed lid parts, a ring and a textured lid with quarter-turn tabs"><figcaption>Lid with quarter-turn threads</figcaption></figure></div></div></article>
-<article class="detail" id="gripper"><div class="wrap"><a class="back" href="#projects">&larr; All projects</a><h2>3-Finger Gripper</h2><p class="where">Prime Robotics</p><div class="stack mid"><figure><img src="images/gripper-photo.jpg" alt="White 3D-printed three-finger robotic gripper with black textured fingertips, tendon strings routed across the palm to three servo spools, and servo cables with small circuit boards trailing across a wooden table"></figure></div><p>A three-finger robotic gripper developed through undergraduate research at Prime Robotics, combining compliant mechanical joints with custom motion-sensing electronics.</p><h3>Mechanical</h3><p>I designed the three-finger mechanism in SolidWorks, using 3D-printed PLA compliant joints to accommodate variations in object shape. The project explores how compliant fingers can support grasping without rigidly matching every object geometry.</p><h3>Electrical</h3><p>I developed and prototyped custom PCBs for motion sensing, integrating IMUs with I2C communication. The design includes an STM32 interface, I2C multiplexing, connectors, and support circuitry. Hardware bring-up and troubleshooting are ongoing.</p><h3>Schematic</h3><div class="stack wide"><figure><button type="button" class="zoombtn" aria-label="Enlarge schematic"><img src="images/palm-board-schematic.jpg" alt="Schematic of the gripper palm board: STM32G031 microcontroller, PCA9548A I2C multiplexer, I2C pull-ups with ESD protection, LSM6DSR IMU, USB connector, connectors, test LEDs, and a 3.3V LDO"></button><figcaption>Gripper palm board schematic (click to enlarge)</figcaption></figure></div><h3>PCB layout</h3><div class="shots"><figure><img src="images/palm-board-3d.jpg" alt="3D render of the palm board PCB, version 2.0, with USB-C, connectors, and an STM32-style microcontroller"><figcaption>Palm board, 3D render</figcaption></figure><figure><img src="images/palm-board-layout.jpg" alt="PCB layout of the palm board showing copper traces and component placement"><figcaption>Palm board, PCB layout</figcaption></figure></div></div></article>
-<article class="detail" id="leg"><div class="wrap"><a class="back" href="#projects">&larr; All projects</a><h2>Quadruped Robot Leg</h2><p class="where">Personal project</p><p>A mechanical design and modeling project for a 6 kg quadruped robot. I developed the leg transmission and modeled its kinematics to evaluate joint motion, workspace, and torque demands. A <a href="#esc">custom BLDC motor controller</a> is being developed as a separate part of the system.</p><h3>Mechanical</h3><p>I designed a compact 45:1 planetary-cycloidal gearbox in SolidWorks and packaged the actuator assemblies into a 3-DOF leg. I compared torque requirements, reduction ratios, and available space when selecting the transmission layout.</p><div class="gallery"><figure><img src="images/leg-gb-ext1.jpg" alt="Exterior of the cycloidal-planetary hybrid gearbox housing, viewed from the cap side"><figcaption>Cycloidal-planetary hybrid gearbox: exterior view 1</figcaption></figure><figure><img src="images/leg-gb-ext2.jpg" alt="Exterior of the cycloidal-planetary hybrid gearbox housing, viewed from the output side"><figcaption>Cycloidal-planetary hybrid gearbox: exterior view 2</figcaption></figure><figure><img src="images/leg-gb-sec1.jpg" alt="Section view of the cycloidal-planetary hybrid gearbox showing the shaft, bearings, and gear stages"><figcaption>Cycloidal-planetary hybrid gearbox: section view 1</figcaption></figure><figure><img src="images/leg-gb-sec2.jpg" alt="Second section view of the cycloidal-planetary hybrid gearbox showing the internal gear stages"><figcaption>Cycloidal-planetary hybrid gearbox: section view 2</figcaption></figure><figure><img src="images/leg-knee.jpg" alt="Close-up of the robotic leg knee showing the 2:1 belt drive between the links"><figcaption>Knee belt-drive concept</figcaption></figure></div><h3>Simulation</h3><p>I developed forward and inverse kinematics models in MATLAB to study joint configurations, workspace limits, and leg motion. I also used the models to assess locomotion and joint torque requirements.</p><h3>Current Status</h3><p>Initial testing of the 45:1 planetary-cycloidal gearbox is complete, with design revisions underway. The belt-drive mechanism has been selected and is awaiting testing.</p><p>The custom BLDC motor controller PCB has been ordered and is awaiting hardware testing.</p><p>The next steps are to refine the gearbox, test the belt drive, implement FOC, and assemble a fully functional robotic leg. The goal is to complete the quadruped and demonstrate basic locomotion by mid-December 2026.</p></div></article>
-<article class="detail" id="esc"><div class="wrap"><a class="back" href="#projects">&larr; All projects</a><h2>Custom BLDC Motor Controller</h2><p class="where">Personal Project | Quadruped Robot</p><p>Designed a custom 6S BLDC motor controller PCB in KiCad for a 6 kg quadruped robot, integrating motor control, current sensing, and embedded processing into a compact board. The initial prototype has been ordered for hardware testing.</p><h3>Hardware Design</h3><p>The controller integrates an STM32F401 microcontroller, a three-phase MOSFET bridge, a DRV8300 gate driver, and low-side current sensing circuitry. Supporting electronics include a 3.3 V buck converter, 9 V gate-driver supply, voltage monitoring, and communication interfaces.</p><p>The PCB was designed to support the electrical and control requirements of a custom robotic actuator.</p><h3>Motor Control &amp; Current Sensing</h3><p>The controller is designed to implement Field-Oriented Control (FOC) for precise torque and position control of the BLDC motor.</p><p>The design incorporates three-phase low-side shunt resistors and current-sense amplifiers to measure motor phase currents. Timer-triggered ADC injected conversions are planned to synchronize current sampling with PWM switching, enabling phase-current feedback for the FOC algorithm.</p><h3>Schematic</h3><div class="stack wide"><figure><button type="button" class="zoombtn" aria-label="Enlarge schematic"><img src="images/esc-schematic.png" alt="Schematic of the motor controller: STM32F401, 3.3V buck, 22.2V to 9V LDO, gate driver, TVS protection, connectors, bulk decoupling, and three half-bridge phases with current sensing"></button><figcaption>Motor controller schematic showing the STM32F401, power regulation, gate driver, three-phase MOSFET bridge, current sensing, and protection circuitry (click to enlarge)</figcaption></figure></div><h3>PCB layout</h3><div class="stack"><figure><img src="images/esc-pcb-1.jpg" alt="PCB layout of the motor controller showing all copper layers and component placement"><figcaption>PCB layout, all layers</figcaption></figure></div><div class="gallery"><figure><img src="images/esc-pcb-2.jpg" alt="PCB layout view of the motor controller, first layer view"><figcaption>Layer view 1</figcaption></figure><figure><img src="images/esc-pcb-3.jpg" alt="PCB layout view of the motor controller showing pads and footprints"><figcaption>Layer view 2</figcaption></figure><figure><img src="images/esc-pcb-4.jpg" alt="PCB layout view of the motor controller, a layer with large copper areas and a few traces"><figcaption>Layer view 3</figcaption></figure><figure><img src="images/esc-pcb-5.jpg" alt="PCB layout view of the motor controller, a layer with blue traces"><figcaption>Layer view 4</figcaption></figure></div><h3>System Integration</h3><p>The controller is intended to communicate with other joint controllers and a higher-level ROS2-based robotic control system.</p><h3>Current Status</h3><p>The initial PCB has been ordered and is awaiting hardware testing. FOC implementation, ADC sampling synchronization, and closed-loop motor control remain to be validated.</p></div></article>
-<article class="detail" id="rocket"><div class="wrap"><a class="back" href="#projects">&larr; All projects</a><h2>Custom Telemetry Ground Station RF Transceiver</h2><p class="where">UBC Rocket</p><p>Developing a custom 4-layer, 915 MHz telemetry ground station PCB for UBC Rocket, independently responsible for the complete hardware design, from component selection and circuit architecture to schematic capture and PCB layout.</p><h3>Hardware Architecture</h3><p>The design integrates an SX1262 RF transceiver and STM32G0 microcontroller, with support for antenna diversity and a target transmit power of 1 W. Supporting circuitry includes USB-C power input, USB-to-UART communication, 3.3 V regulation, and an SMA antenna interface.</p><p>The system is designed for long-range telemetry communication, targeting a 40 km line-of-sight range.</p><h3>RF Design and Simulation</h3><ul><li>Researched RF impedance matching, transmission lines, and matching network design to support operation at 915 MHz.</li><li>Used LTspice to simulate impedance matching networks, evaluating frequency response and impedance transformations between the RF transceiver and 50 &Omega; antenna interface.</li></ul><h3>Current Status</h3><p>RF component selection, impedance matching simulations, and hardware design are in progress. PCB fabrication and experimental RF validation have not yet been completed.</p></div></article>
-<article class="detail" id="elrs"><div class="wrap"><a class="back" href="#projects">&larr; All projects</a><h2>2.4 GHz ExpressLRS Receiver</h2><p class="where">UBC UAS Electrical</p><p>I am developing a compact, 5 V ExpressLRS receiver for UBC Uncrewed Aircraft Systems, with adjustable RF transmit power.</p><h3>System design</h3><p>I am researching RF transceivers, antenna interfaces, and power-management components to define the system architecture and select parts for a true-diversity design.</p><h3>Status</h3><p>Component research and architecture development are ongoing; performance results are not yet available.</p></div></article>
-</main>
+                <img
+                    class="portrait"
+                    src="images/portfolio_profile_pic.jpg"
+                    alt="Portrait of Annie Sun"
+                >
 
-<footer><div class="wrap">© 2026 Annie Sun</div></footer>
-<script src="script.js"></script>
+                <div>
+
+                    <h1>Hi, I’m Annie Sun.</h1>
+
+                    <p>
+                        I’m a Mechanical Engineering student at the University
+                        of British Columbia (BASc, expected April 2029).
+                        I'm passionate about robotics, PCBs, and mechanical design.
+
+                        I develop mechanical systems, custom PCBs, and simulations
+                        through my roles in design teams, personal projects,
+                        and in undergraduate research.
+
+                        I am deeply passionate about the integration of
+                        different engineering disciplines.
+
+                        My projects range from designing custom gearboxes,
+                        motor controllers, and RF communication systems.
+
+                        These experiences have strengthened my problem-solving
+                        skills and my ability to approach engineering challenges
+                        from both mechanical and electrical perspectives.
+                    </p>
+
+                    <div class="btns">
+
+                        <a class="btn main" href="#projects">
+                            Projects
+                        </a>
+
+                        <!-- LinkedIn Button -->
+
+                        <a
+                            class="btn"
+                            href="https://www.linkedin.com/in/anniesun154/"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+
+                            LinkedIn
+                        </a>
+
+                        <!-- GitHub Button -->
+
+                        <a
+                            class="btn"
+                            href="https://github.com/Annie308"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+
+                            GitHub
+                        </a>
+
+                        <!-- Resume Button -->
+
+                        <a
+                            class="btn"
+                            href="files/resume.pdf"
+                            download
+                            data-dl
+                        >
+                            Download Resume
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==========================================
+                 PROJECT CARDS
+            =========================================== -->
+
+            <section id="projects">
+                <div class="wrap">
+
+                    <h2>Projects</h2>
+
+                    <p class="sub">
+                        Selected work in robotic mechanisms, motor control,
+                        RF electronics, and UAV systems.
+                    </p>
+
+                    <div class="grid">
+
+                        <!-- PROJECT CARD: UAV Water Container -->
+
+                        <a class="card" href="#uas">
+
+                            <img
+                                class="thumb"
+                                src="images/water-assembly.jpg"
+                                alt="Full 4L transparent water container assembly mounted onto the UAS drone"
+                            >
+
+                            <h3>4L UAV Water Container</h3>
+
+                            <p class="where">
+                                UBC UAS Payload
+                            </p>
+
+                            <p>
+                                Designed and manufactured a 4L transparent,
+                                lightweight waterproof container for an autonomous
+                                UAV turret system used at the 2025 AEAC competition.
+                            </p>
+
+                            <ul class="tags">
+                                <li>OnShape</li>
+                                <li>Thermoforming</li>
+                                <li>3D printing</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+
+
+                        <!-- PROJECT CARD: ExpressLRS Receiver -->
+
+                        <a class="card" href="#elrs">
+
+                            <img
+                                class="thumb"
+                                src="images/elrs-3d.jpg"
+                                alt="3D render of the custom 2.4 GHz ExpressLRS transceiver PCB"
+                            >
+
+                            <h3>2.4 GHz ExpressLRS Receiver</h3>
+
+                            <p class="where">UBC UAS Electrical</p>
+
+                            <p>
+                                Developing a compact 5 V receiver with adjustable
+                                RF transmit power; researching components for
+                                a true-diversity RF architecture.
+                            </p>
+
+                            <ul class="tags">
+                                <li>2.4 GHz RF</li>
+                                <li>ExpressLRS</li>
+                                <li>Power management</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+
+
+                        <!-- PROJECT CARD: 3-Finger Gripper -->
+
+                        <a class="card" href="#gripper">
+
+                            <img
+                                class="thumb"
+                                src="images/gripper-cover.jpg"
+                                alt="SolidWorks render of the 3-finger gripper with its fingers spread above the palm base"
+                            >
+
+                            <h3>3-Finger Gripper</h3>
+
+                            <p class="where">Prime Robotics</p>
+
+                            <p>
+                                Three-finger robotic gripper with 3D-printed
+                                PLA compliant joints and custom IMU sensing PCBs.
+                            </p>
+
+                            <ul class="tags">
+                                <li>SolidWorks</li>
+                                <li>STM32</li>
+                                <li>I2C</li>
+                                <li>PCB design</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+
+
+                        <!-- PROJECT CARD: Rocket Ground Station (Hidden) -->
+
+                        <!--
+                        <a class="card" href="#rocket">
+
+                            <h3>Custom Telemetry Ground Station RF Transceiver</h3>
+
+                            <p class="where">UBC Rocket</p>
+
+                            <p>
+                                Developing a custom 4-layer, 915 MHz ground
+                                station PCB using an SX1262 transceiver and
+                                STM32G0, with antenna diversity support,
+                                USB-C power, and an SMA antenna interface.
+                            </p>
+
+                            <ul class="tags">
+                                <li>SX1262</li>
+                                <li>STM32G0</li>
+                                <li>915 MHz</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+                        -->
+
+
+                        <!-- PROJECT CARD: Audio Spectrum Analyzer -->
+
+                        <a class="card" href="#equalizer">
+
+                            <img
+                                class="thumb"
+                                src="images/equalizer-3d-front.jpg"
+                                alt="3D render of the seven-band audio spectrum visualizer LED display"
+                            >
+
+                            <h3>7-Band Audio Spectrum Analyzer PCB</h3>
+
+                            <p class="where">Personal project</p>
+
+                            <p>
+                                Designed a seven-band analog spectrum analyzer
+                                board with microphone input, repeated filter
+                                and peak-detection stages, and compact
+                                four-layer PCB layout for hardware testing.
+                            </p>
+
+                            <ul class="tags">
+                                <li>Analog electronics</li>
+                                <li>PCB design</li>
+                                <li>Audio filtering</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+
+
+                        <!-- PROJECT CARD: BLDC Motor Controller -->
+
+                        <a class="card" href="#esc">
+
+                            <img
+                                class="thumb"
+                                src="images/esc-3d.jpg"
+                                alt="3D render of the motor controller board"
+                            >
+
+                            <h3>Custom BLDC Motor Controller</h3>
+
+                            <p class="where">
+                                Personal project, quadruped robot leg
+                            </p>
+
+                            <p>
+                                Custom 6S BLDC motor controller featuring an
+                                STM32 MCU, three-phase MOSFET bridge, gate
+                                driver, and current sensing; initial PCB ordered.
+                            </p>
+
+                            <ul class="tags">
+                                <li>KiCad</li>
+                                <li>STM32</li>
+                                <li>BLDC control</li>
+                                <li>PCB design</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+
+
+                        <!-- PROJECT CARD: Quadruped Robot Leg -->
+
+                        <a class="card" href="#leg">
+
+                            <img
+                                class="thumb"
+                                src="images/leg-assembly.JPG"
+                                alt="SolidWorks assembly of the 3-DOF robotic leg with three yellow gearbox housings and black links"
+                            >
+
+                            <h3>Quadruped Robot Leg</h3>
+
+                            <p class="where">Personal project</p>
+
+                            <p>
+                                3-DOF leg for a 6 kg quadruped, featuring
+                                45:1 planetary-cycloidal gearboxes and
+                                MATLAB kinematics models.
+                            </p>
+
+                            <ul class="tags">
+                                <li>SolidWorks</li>
+                                <li>Cycloidal drive</li>
+                                <li>MATLAB</li>
+                            </ul>
+
+                            <span class="more">View project</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- ==========================================
+                 EXPERIENCE
+            =========================================== -->
+
+            <section id="experience">
+                <div class="wrap">
+
+                    <h2>Experience</h2>
+
+                    <p class="sub">
+                        Teams and labs where I design and build.
+                    </p>
+
+
+                    <!-- EXPERIENCE: UBC Uncrewed Aircraft Systems -->
+
+                    <article class="exprow">
+
+                        <img
+                            class="logo"
+                            src="images/ubc-uas-logo.png"
+                            alt="UBC Uncrewed Aircraft Systems logo"
+                        >
+
+                        <div class="exptext">
+
+                            <h3>UBC Uncrewed Aircraft Systems</h3>
+
+                            <!-- Electrical Member -->
+
+                            <p class="where">
+                                Electrical Member · September 2026 – Present
+                            </p>
+
+                            <ul>
+
+                                <li>
+                                    Designed and routed a custom 2.4 GHz
+                                    ExpressLRS RF transceiver PCB with an
+                                    external power amplifier targeting 1 W
+                                    transmit power for UAV communications.
+                                </li>
+
+                                <li>
+                                    Designed and simulated RF matching and
+                                    filtering networks in LTspice, evaluating
+                                    S-parameters and insertion loss.
+                                </li>
+
+                                <li>
+                                    Developed transmit and receive circuitry
+                                    with controlled-impedance routing, via
+                                    shielding, and power sequencing.
+                                </li>
+
+                            </ul>
+
+                            <!-- Payload Member -->
+
+                            <p class="where second">
+                                Payload Member · September 2025 – August 2026
+                            </p>
+
+                            <ul>
+
+                                <li>
+                                    Collaborated with a multidisciplinary team
+                                    to design, test, and integrate a UAV
+                                    water-delivery mechanism, contributing to a
+                                    fourth-place finish among 16 teams.
+                                </li>
+
+                                <li>
+                                    Designed and manufactured a 4L PETG UAV
+                                    water-payload container in Onshape with a
+                                    custom thermoforming mould.
+                                </li>
+
+                                <li>
+                                    Developed a 3D-printed quarter-turn locking
+                                    mechanism for rapid payload installation,
+                                    achieving a two-minute attachment time with
+                                    no leaks observed during testing.
+                                </li>
+
+                            </ul>
+
+                            <p class="rel">
+                                Related projects:
+                                <a href="#elrs">
+                                    2.4 GHz ExpressLRS Receiver
+                                </a>
+                                ·
+                                <a href="#uas">
+                                    4L UAV Water Container
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXPERIENCE: UBC Rocket -->
+
+                    <article class="exprow">
+
+                        <img
+                            class="logo"
+                            src="images/ubc-rocket-logo.png"
+                            alt="UBC Rocket logo"
+                        >
+
+                        <div class="exptext">
+
+                            <h3>UBC Rocket</h3>
+
+                            <p class="where">
+                                Avionics Hardware Member · September 2026 – Present
+                            </p>
+
+                            <ul>
+
+                                <li>
+                                    Defined the hardware architecture for a
+                                    custom 4-layer, 915 MHz telemetry ground
+                                    station PCB integrating an SX1262 RF
+                                    transceiver, STM32G0 MCU, and external
+                                    power amplifier targeting 1 W transmit power.
+                                </li>
+
+                                <li>
+                                    Designed and simulated 915 MHz impedance-
+                                    matching networks in LTspice, analyzing
+                                    complex impedance and reflection coefficients
+                                    with Smith charts to guide component selection.
+                                </li>
+
+                            </ul>
+
+                            <p class="rel">
+                                Related project:
+                                <a href="#rocket">
+                                    Custom Telemetry Ground Station RF Transceiver
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXPERIENCE: Prime Robotics -->
+
+                    <article class="exprow">
+
+                        <img
+                            class="logo"
+                            src="images/prime-robotics-logo.jpg"
+                            alt="Prime Robotics logo"
+                        >
+
+                        <div class="exptext">
+
+                            <h3>Prime Robotics</h3>
+
+                            <p class="where">
+                                Undergraduate Research Student · July 2026 – Present
+                            </p>
+
+                            <ul>
+
+                                <li>
+                                    Designed a custom IMU controller PCB in
+                                    KiCad with an STM32 MCU, I2C multiplexing,
+                                    and supporting circuitry for up to 7 IMU
+                                    modules.
+                                </li>
+
+                                <li>
+                                    Designed and prototyped compliant-joint
+                                    fingers in SolidWorks using 3D-printed PLA
+                                    for a low-cost, 5-DOF, three-finger
+                                    underactuated robotic gripper.
+                                </li>
+
+                                <li>
+                                    Integrated finger assemblies with a
+                                    gear-and-rail mechanism, iterating on CAD
+                                    geometry and physical prototypes to improve
+                                    compliance, manufacturability, and assembly.
+                                </li>
+
+                            </ul>
+
+                            <p class="rel">
+                                Related project:
+                                <a href="#gripper">3-Finger Gripper</a>
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- ==========================================
+                 SKILLS
+            =========================================== -->
+
+            <section id="skills" class="skills">
+                <div class="wrap">
+
+                    <h2>My Skills</h2>
+
+                    <p class="sub">
+                        A short list of the tools and skills I use in my projects.
+                    </p>
+
+                    <div class="skills-rule" aria-hidden="true"></div>
+
+                    <div class="skills-grid">
+
+                        <!-- SKILL: Mechanical Design -->
+
+                        <div class="skill">
+
+                            <span class="skill-icon" aria-hidden="true">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <circle
+                                        cx="12"
+                                        cy="12"
+                                        r="8"
+                                        stroke-width="3"
+                                        stroke-dasharray="2.6 2.6"
+                                    />
+                                    <circle cx="12" cy="12" r="5.5"/>
+                                    <circle cx="12" cy="12" r="2"/>
+                                </svg>
+
+                            </span>
+
+                            <h3>Mechanical Design</h3>
+
+                            <p>
+                                SolidWorks, Onshape, Fusion 360,
+                                Gearbox Design, Mechanical Assembly Design
+                            </p>
+
+                        </div>
+
+
+                        <!-- SKILL: Electronics & PCB Design -->
+
+                        <div class="skill">
+
+                            <span class="skill-icon" aria-hidden="true">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M3 7h6l3 4h5"/>
+                                    <circle cx="19" cy="11" r="2"/>
+                                    <path d="M3 12h4"/>
+                                    <path d="M3 17h8l3-3h3"/>
+                                    <circle cx="19" cy="14" r="0.01"/>
+                                    <circle cx="3" cy="7" r="0.01"/>
+                                    <circle cx="20" cy="17" r="2"/>
+                                    <path d="M14 17h4"/>
+                                </svg>
+
+                            </span>
+
+                            <h3>Electronics &amp; PCB Design</h3>
+
+                            <p>
+                                KiCad, Altium Designer, Schematic Capture,
+                                PCB Layout, Circuit Design
+                            </p>
+
+                        </div>
+
+
+                        <!-- SKILL: Programming Languages -->
+
+                        <div class="skill">
+
+                            <span class="skill-icon" aria-hidden="true">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <polyline points="8 7 3 12 8 17"/>
+                                    <polyline points="16 7 21 12 16 17"/>
+                                    <line x1="14" y1="5" x2="10" y2="19"/>
+                                </svg>
+
+                            </span>
+
+                            <h3>Programming Languages</h3>
+
+                            <p>
+                                C, C++, Python, MATLAB
+                            </p>
+
+                        </div>
+
+
+                        <!-- SKILL: Simulation & Analysis -->
+
+                        <div class="skill">
+
+                            <span class="skill-icon" aria-hidden="true">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M3 3v18h18"/>
+                                    <polyline points="7 16 11 11 14 13 20 6"/>
+                                    <polyline points="16 6 20 6 20 10"/>
+                                </svg>
+
+                            </span>
+
+                            <h3>Simulation &amp; Analysis</h3>
+
+                            <p>
+                                MATLAB, LTspice, Forward &amp; Inverse Kinematics,
+                                RF Impedance Matching
+                            </p>
+
+                        </div>
+
+
+                        <!-- SKILL: Embedded Systems -->
+
+                        <div class="skill">
+
+                            <span class="skill-icon" aria-hidden="true">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <rect x="7" y="7" width="10" height="10" rx="1"/>
+                                    <path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>
+                                </svg>
+
+                            </span>
+
+                            <h3>Embedded Systems</h3>
+
+                            <p>
+                                STM32, STM32CubeIDE, I2C, SPI, UART,
+                                Sensor Integration, BLDC Motor Control
+                            </p>
+
+                        </div>
+
+
+                        <!-- SKILL: Manufacturing & Prototyping -->
+
+                        <div class="skill">
+
+                            <span class="skill-icon" aria-hidden="true">
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/>
+                                    <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>
+                                </svg>
+
+                            </span>
+
+                            <h3>Manufacturing &amp; Prototyping</h3>
+
+                            <p>
+                                FDM 3D Printing, Thermoforming,
+                                Rapid Prototyping, Design for Manufacturability
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- ==========================================
+                 RESUME
+            =========================================== -->
+
+            <section id="resume">
+                <div class="wrap">
+
+                    <h2>Resume</h2>
+
+                    <p class="sub">
+                        BASc in Mechanical Engineering,
+                        University of British Columbia
+                        (September 2025 – April 2029, expected).
+                    </p>
+
+                    <a
+                        class="btn main"
+                        href="files/resume.pdf"
+                        download
+                        data-dl
+                    >
+                        Download Resume
+                    </a>
+
+                </div>
+            </section>
+
+
+            <!-- ==========================================
+                 CONTACT
+            =========================================== -->
+
+            <section id="contact">
+                <div class="wrap">
+
+                    <h2>Contact</h2>
+
+                    <p class="sub">
+                        Want to talk about a project or role? Reach out.
+                    </p>
+
+                    <p style="margin:0 0 20px;font-size:1.15rem;font-weight:500">
+                        anniesun5467@email.com
+                    </p>
+
+                    <div class="btns" style="margin-top:0">
+
+                        <!-- LinkedIn -->
+
+                        <a
+                            class="btn"
+                            href="https://www.linkedin.com/in/anniesun154/"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+
+                            LinkedIn
+                        </a>
+
+                        <!-- GitHub -->
+
+                        <a
+                            class="btn"
+                            href="https://github.com/Annie308"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+        <!-- End of home page -->
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: 4L UAV WATER CONTAINER
+        =============================================== -->
+
+        <article class="detail" id="uas">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>4L UAV Water Container</h2>
+
+                <p class="where">UBC UAS Payload</p>
+
+                <p>
+                    I designed and manufactured a 4L transparent water
+                    container for the payload of a UBC UAS drone. The container
+                    was used in the 2025 AEAC competition as part of an
+                    autonomous turret system, where UBC UAS placed fourth out
+                    of 16 teams.
+                </p>
+
+                <h3>Manufacturing</h3>
+
+                <p>
+                    I researched manufacturing processes for lightweight,
+                    waterproof containers and selected thermoforming for the
+                    transparent PETG body. I studied thermoforming techniques,
+                    including draft angles, and designed the geometry and mold
+                    to support reliable forming and fit.
+                </p>
+
+                <h3>Mounting and sealing</h3>
+
+                <p>
+                    I designed a custom quarter-turn locking mechanism with
+                    3D-printed threads for fast attachment to the payload plate.
+                    Working with the payload team, I developed a lid sealing
+                    solution using gaskets and plumber's tape. The final setup
+                    achieved minimal leakage even when the container was flipped
+                    upside down.
+                </p>
+
+                <!-- Image Gallery -->
+
+                <div class="gallery three">
+
+                    <figure>
+
+                        <img
+                            src="images/water-thermoformed.jpg"
+                            alt="Clear thermoformed plastic container, upside down on a metal table"
+                        >
+
+                        <figcaption>
+                            Thermoformed container
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/water-mold.jpg"
+                            alt="Dark grey thermoforming mold shaped like a cone with a wide flange"
+                        >
+
+                        <figcaption>
+                            Thermoforming mold
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/water-lid.jpg"
+                            alt="Two black 3D printed lid parts, a ring and a textured lid with quarter-turn tabs"
+                        >
+
+                        <figcaption>
+                            Lid with quarter-turn threads
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: 3-FINGER GRIPPER
+        =============================================== -->
+
+        <article class="detail" id="gripper">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>3-Finger Gripper</h2>
+
+                <p class="where">Prime Robotics</p>
+
+                <div class="stack mid">
+
+                    <figure>
+
+                        <img
+                            src="images/gripper-photo.jpg"
+                            alt="White 3D-printed three-finger robotic gripper with black textured fingertips, tendon strings routed across the palm to three servo spools, and servo cables with small circuit boards trailing across a wooden table"
+                        >
+
+                    </figure>
+
+                </div>
+
+                <p>
+                    A three-finger robotic gripper developed through
+                    undergraduate research at Prime Robotics, combining
+                    compliant mechanical joints with custom motion-sensing
+                    electronics.
+                </p>
+
+                <h3>Mechanical</h3>
+
+                <p>
+                    I designed the three-finger mechanism in SolidWorks,
+                    using 3D-printed PLA compliant joints to accommodate
+                    variations in object shape.
+
+                    The project explores how compliant fingers can support
+                    grasping without rigidly matching every object geometry.
+                </p>
+
+                <h3>Electrical</h3>
+
+                <p>
+                    I developed and prototyped custom PCBs for motion
+                    sensing, integrating IMUs with I2C communication.
+
+                    The design includes an STM32 interface, I2C multiplexing,
+                    connectors, and support circuitry.
+
+                    Hardware bring-up and troubleshooting are ongoing.
+                </p>
+
+                <h3>Schematic</h3>
+
+                <div class="stack wide">
+
+                    <figure>
+
+                        <button
+                            type="button"
+                            class="zoombtn"
+                            aria-label="Enlarge schematic"
+                        >
+                            <img
+                                src="images/palm-board-schematic.jpg"
+                                alt="Schematic of the gripper palm board: STM32G031 microcontroller, PCA9548A I2C multiplexer, I2C pull-ups with ESD protection, LSM6DSR IMU, USB connector, connectors, test LEDs, and a 3.3V LDO"
+                            >
+                        </button>
+
+                        <figcaption>
+                            Gripper palm board schematic (click to enlarge)
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <h3>PCB layout</h3>
+
+                <div class="shots">
+
+                    <figure>
+
+                        <img
+                            src="images/palm-board-3d.jpg"
+                            alt="3D render of the palm board PCB, version 2.0, with USB-C, connectors, and an STM32-style microcontroller"
+                        >
+
+                        <figcaption>
+                            Palm board, 3D render
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/palm-board-layout.jpg"
+                            alt="PCB layout of the palm board showing copper traces and component placement"
+                        >
+
+                        <figcaption>
+                            Palm board, PCB layout
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: QUADRUPED ROBOT LEG
+        =============================================== -->
+
+        <article class="detail" id="leg">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>Quadruped Robot Leg</h2>
+
+                <p class="where">Personal project</p>
+
+                <p>
+                    A mechanical design and modeling project for a
+                    6 kg quadruped robot.
+
+                    I developed the leg transmission and modeled its
+                    kinematics to evaluate joint motion, workspace,
+                    and torque demands.
+
+                    A <a href="#esc">custom BLDC motor controller</a>
+                    is being developed as a separate part of the system.
+                </p>
+
+
+                <!-- Mechanical Design -->
+
+                <h3>Mechanical Design</h3>
+
+                <p>
+                    I designed a compact 45:1 planetary-cycloidal gearbox
+                    in SolidWorks and packaged the actuator assemblies
+                    into a 3-DOF leg.
+
+                    I compared torque requirements, reduction ratios,
+                    and available space when selecting the transmission layout.
+                </p>
+
+
+                <!-- Gearbox Image Gallery -->
+
+                <div class="gallery">
+
+                    <figure>
+
+                        <img
+                            src="images/leg-gb-ext1.jpg"
+                            alt="Exterior of the cycloidal-planetary hybrid gearbox housing, viewed from the cap side"
+                        >
+
+                        <figcaption>
+                            Cycloidal-planetary hybrid gearbox: exterior view 1
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/leg-gb-ext2.jpg"
+                            alt="Exterior of the cycloidal-planetary hybrid gearbox housing, viewed from the output side"
+                        >
+
+                        <figcaption>
+                            Cycloidal-planetary hybrid gearbox: exterior view 2
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/leg-gb-sec1.jpg"
+                            alt="Section view of the cycloidal-planetary hybrid gearbox showing the shaft, bearings, and gear stages"
+                        >
+
+                        <figcaption>
+                            Cycloidal-planetary hybrid gearbox: section view 1
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/leg-gb-sec2.jpg"
+                            alt="Second section view of the cycloidal-planetary hybrid gearbox showing the internal gear stages"
+                        >
+
+                        <figcaption>
+                            Cycloidal-planetary hybrid gearbox: section view 2
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/leg-knee.jpg"
+                            alt="Close-up of the robotic leg knee showing the 2:1 belt drive between the links"
+                        >
+
+                        <figcaption>
+                            Knee belt-drive concept
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <!-- Current Status -->
+
+                <h3>Current Status</h3>
+
+                <p>
+                    Initial testing of the 45:1 planetary-cycloidal
+                    gearbox is complete, with design revisions underway.
+
+                    The belt-drive mechanism has been selected and is
+                    awaiting testing.
+                </p>
+
+                <p>
+                    The custom BLDC motor controller PCB has been ordered
+                    and is awaiting hardware testing.
+                </p>
+
+                <p>
+                    The next steps are to refine the gearbox, test the
+                    belt drive, implement FOC, and assemble a fully
+                    functional robotic leg.
+
+                    The goal is to complete the quadruped and demonstrate
+                    basic locomotion by mid-December 2026.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: BLDC MOTOR CONTROLLER
+        =============================================== -->
+
+        <article class="detail" id="esc">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>Custom BLDC Motor Controller</h2>
+
+                <p class="where">
+                    Personal Project | Quadruped Robot
+                </p>
+
+                <p>
+                    Designed a custom 6S BLDC motor controller PCB in
+                    KiCad for a 6 kg quadruped robot, integrating motor
+                    control, current sensing, and embedded processing
+                    into a compact board.
+
+                    The initial prototype has been ordered for hardware
+                    testing.
+                </p>
+
+
+                <!-- Hardware Design -->
+
+                <h3>Hardware Design</h3>
+
+                <p>
+                    The controller integrates an STM32F401 microcontroller,
+                    a three-phase MOSFET bridge, a DRV8300 gate driver,
+                    and low-side current sensing circuitry.
+
+                    Supporting electronics include a 3.3 V buck converter,
+                    9 V gate-driver supply, voltage monitoring, and
+                    communication interfaces.
+                </p>
+
+                <p>
+                    The PCB was designed to support the electrical and
+                    control requirements of a custom robotic actuator.
+                </p>
+
+
+                <!-- Motor Control & Current Sensing -->
+
+                <h3>Motor Control &amp; Current Sensing</h3>
+
+                <p>
+                    The controller is designed to implement Field-Oriented
+                    Control (FOC) for precise torque and position control
+                    of the BLDC motor.
+                </p>
+
+                <p>
+                    The design incorporates three-phase low-side shunt
+                    resistors and current-sense amplifiers to measure
+                    motor phase currents.
+
+                    Timer-triggered ADC injected conversions are planned
+                    to synchronize current sampling with PWM switching,
+                    enabling phase-current feedback for the FOC algorithm.
+                </p>
+
+
+                <!-- Schematic -->
+
+                <h3>Schematic</h3>
+
+                <div class="stack wide">
+
+                    <figure>
+
+                        <button
+                            type="button"
+                            class="zoombtn"
+                            aria-label="Enlarge schematic"
+                        >
+                            <img
+                                src="images/esc-schematic.png"
+                                alt="Schematic of the motor controller: STM32F401, 3.3V buck, 22.2V to 9V LDO, gate driver, TVS protection, connectors, bulk decoupling, and three half-bridge phases with current sensing"
+                            >
+                        </button>
+
+                        <figcaption>
+                            Motor controller schematic showing the STM32F401,
+                            power regulation, gate driver, three-phase MOSFET
+                            bridge, current sensing, and protection circuitry
+                            (click to enlarge)
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- PCB Layout -->
+
+                <h3>PCB layout</h3>
+
+                <div class="stack">
+
+                    <figure>
+
+                        <img
+                            src="images/esc-pcb-1.jpg"
+                            alt="PCB layout of the motor controller showing all copper layers and component placement"
+                        >
+
+                        <figcaption>
+                            PCB layout, all layers
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- Individual PCB Layers -->
+
+                <div class="gallery">
+
+                    <figure>
+
+                        <img
+                            src="images/esc-pcb-2.jpg"
+                            alt="PCB layout view of the motor controller, first layer view"
+                        >
+
+                        <figcaption>Layer view 1</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/esc-pcb-3.jpg"
+                            alt="PCB layout view of the motor controller showing pads and footprints"
+                        >
+
+                        <figcaption>Layer view 2</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/esc-pcb-4.jpg"
+                            alt="PCB layout view of the motor controller, a layer with large copper areas and a few traces"
+                        >
+
+                        <figcaption>Layer view 3</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/esc-pcb-5.jpg"
+                            alt="PCB layout view of the motor controller, a layer with blue traces"
+                        >
+
+                        <figcaption>Layer view 4</figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- System Integration -->
+
+                <h3>System Integration</h3>
+
+                <p>
+                    The controller is intended to communicate with other
+                    joint controllers and a higher-level ROS2-based
+                    robotic control system.
+                </p>
+
+
+                <!-- Current Status -->
+
+                <h3>Current Status</h3>
+
+                <p>
+                    The initial PCB has been ordered and is awaiting
+                    hardware testing.
+
+                    FOC implementation, ADC sampling synchronization,
+                    and closed-loop motor control remain to be validated.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: AUDIO SPECTRUM ANALYZER
+        =============================================== -->
+
+        <article class="detail" id="equalizer">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>7-Band Audio Spectrum Analyzer PCB</h2>
+
+                <p class="where">Personal project</p>
+
+
+                <!-- 3D PCB Renders -->
+
+                <div class="shots">
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-3d-front.jpg"
+                            alt="3D render of the analog component side"
+                        >
+
+                        <figcaption>
+                            LED display side
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-3d-back.jpg"
+                            alt="3D render of the LED display side"
+                        >
+
+                        <figcaption>
+                            Analog component side
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- Project Introduction -->
+
+                <p>
+                    A custom PCB implementation of a seven-band analog
+                    audio spectrum analyzer.
+
+                    The board accepts a microphone signal and routes
+                    it through repeated filter and peak-detection stages
+                    for frequency-band analysis.
+                </p>
+
+
+                <!-- Analog Design -->
+
+                <h3>Analog Design</h3>
+
+                <p>
+                    The circuit uses a repeated channel architecture
+                    for consistency across the frequency bands.
+
+                    The board includes separate analog power distribution,
+                    microphone input, signal routing, test access,
+                    and labeled peak and filter sections.
+                </p>
+
+
+                <!-- Analog Circuit Simulation -->
+
+                <h3>Analog Circuit Simulation</h3>
+
+
+                <!-- MATLAB Filter Simulation -->
+
+                <p>
+                    I used MATLAB to model the frequency responses of
+                    seven logarithmically spaced multiple-feedback (MFB)
+                    band-pass filters and evaluate the overlap between
+                    adjacent channels.
+
+                    The plot shows an initial filter-bank design with
+                    center frequencies from 20 Hz to 10 kHz.
+                </p>
+
+                <div class="stack wide">
+
+                    <figure>
+
+                        <button
+                            type="button"
+                            class="zoombtn"
+                            aria-label="Enlarge MATLAB filter response"
+                        >
+                            <img
+                                src="images/equalizer-matlab-filter-response.png"
+                                alt="MATLAB plot of seven normalized MFB band-pass filter responses on logarithmic frequency and magnitude axes"
+                            >
+                        </button>
+
+                        <figcaption>
+                            MATLAB filter-bank response model
+                            (click to enlarge). The vertical axis displays
+                            linear magnitude on a logarithmic scale,
+                            despite the original dB label.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- LTspice Peak Detector Simulation -->
+
+                <p>
+                    I also used LTspice to investigate the transient
+                    response of an op-amp-based peak detector.
+
+                    The example uses a 6 Hz sinusoidal input and a
+                    100 k&Omega; resistor with a 1 &micro;F hold capacitor,
+                    giving a nominal RC discharge time constant of 100 ms.
+                </p>
+
+                <div class="stack wide">
+
+                    <figure>
+
+                        <button
+                            type="button"
+                            class="zoombtn"
+                            aria-label="Enlarge LTspice peak detector simulation"
+                        >
+                            <img
+                                src="images/equalizer-ltspice-peak-detector.png"
+                                alt="LTspice peak detector schematic and transient plot showing sinusoidal input and peak-hold output with exponential decay"
+                            >
+                        </button>
+
+                        <figcaption>
+                            LTspice peak-detector transient simulation
+                            showing peak tracking and capacitor discharge
+                            (click to enlarge). Simulation results are
+                            not hardware measurements.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- PCB Layout -->
+
+                <h3>PCB Layout</h3>
+
+                <p>
+                    The layout organizes the analog signal paths across
+                    a large, clearly labeled board.
+
+                    The four-layer PCB uses surface-mount components,
+                    dedicated test points, and compact routing for
+                    the analog circuitry and LED display.
+                </p>
+
+
+                <!-- Complete PCB Layout -->
+
+                <div class="stack">
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-pcb-1.jpg"
+                            alt="Spectrum analyzer PCB: Complete PCB layout, all layers"
+                        >
+
+                        <figcaption>
+                            Complete PCB layout, all layers
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- Individual PCB Layers -->
+
+                <div class="gallery">
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-pcb-2.jpg"
+                            alt="Spectrum analyzer PCB: Front copper"
+                        >
+
+                        <figcaption>
+                            Front copper
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-pcb-3.jpg"
+                            alt="Spectrum analyzer PCB: Inner plane layer"
+                        >
+
+                        <figcaption>
+                            Inner plane layer
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-pcb-4.jpg"
+                            alt="Spectrum analyzer PCB: Inner signal routing layer"
+                        >
+
+                        <figcaption>
+                            Inner signal routing layer
+                        </figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <img
+                            src="images/equalizer-pcb-5.jpg"
+                            alt="Spectrum analyzer PCB: Back copper"
+                        >
+
+                        <figcaption>
+                            Back copper
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- Design Details -->
+
+                <h3>Design Details</h3>
+
+                <ul>
+
+                    <li>
+                        Microphone signal input and analog power rails
+                    </li>
+
+                    <li>
+                        Seven labeled peak and filter bands
+                    </li>
+
+                    <li>
+                        Repeated analog filter and detection stages
+                    </li>
+
+                    <li>
+                        Board-mounted test and power connections
+                    </li>
+
+                </ul>
+
+
+                <!-- Current Status -->
+
+                <h3>Status</h3>
+
+                <p>
+                    PCB documentation and hardware validation are ongoing.
+
+                    The project focuses on analog filtering, peak detection,
+                    signal-path layout, and practical prototype assembly.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: ROCKET GROUND STATION (Hidden)
+        =============================================== -->
+
+        <!--
+        <article class="detail" id="rocket">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>Custom Telemetry Ground Station RF Transceiver</h2>
+
+                <p class="where">UBC Rocket</p>
+
+                <p>
+                    Developing a custom 4-layer, 915 MHz telemetry ground
+                    station PCB for UBC Rocket, independently responsible
+                    for the complete hardware design, from component
+                    selection and circuit architecture to schematic
+                    capture and PCB layout.
+                </p>
+
+                <h3>Hardware Architecture</h3>
+
+                <p>
+                    The design integrates an SX1262 RF transceiver and
+                    STM32G0 microcontroller, with support for antenna
+                    diversity and a target transmit power of 1 W.
+
+                    Supporting circuitry includes USB-C power input,
+                    USB-to-UART communication, 3.3 V regulation,
+                    and an SMA antenna interface.
+                </p>
+
+                <p>
+                    The system is designed for long-range telemetry
+                    communication, targeting a 40 km line-of-sight range.
+                </p>
+
+                <h3>RF Design and Simulation</h3>
+
+                <ul>
+
+                    <li>
+                        Researched RF impedance matching, transmission
+                        lines, and matching network design to support
+                        operation at 915 MHz.
+                    </li>
+
+                    <li>
+                        Used LTspice to simulate impedance matching networks,
+                        evaluating frequency response and impedance
+                        transformations between the RF transceiver and
+                        50 &Omega; antenna interface.
+                    </li>
+
+                </ul>
+
+                <div class="stack wide">
+
+                    <figure>
+
+                        <button
+                            type="button"
+                            class="zoombtn"
+                            aria-label="Enlarge impedance matching simulation"
+                        >
+                            <img
+                                src="images/ubc-rocket-impedance-matching.png"
+                                alt="LTspice simulation showing an RF front-end matching schematic and simulated S-parameter frequency response, with a cursor near 915 MHz"
+                            >
+                        </button>
+
+                        <figcaption>
+                            LTspice impedance-matching schematic and simulated
+                            S-parameter response near 915 MHz
+                            (click to enlarge). Simulation results are
+                            not yet validated with hardware measurements.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <h3>Current Status</h3>
+
+                <p>
+                    RF component selection, impedance matching simulations,
+                    and hardware design are in progress.
+
+                    PCB fabrication and experimental RF validation
+                    have not yet been completed.
+                </p>
+
+            </div>
+        </article>
+        -->
+
+
+        <!-- ==============================================
+             PROJECT DETAIL: EXPRESSLRS RECEIVER
+        =============================================== -->
+
+        <article class="detail" id="elrs">
+            <div class="wrap">
+
+                <a class="back" href="#projects">
+                    &larr; All projects
+                </a>
+
+                <h2>2.4 GHz ExpressLRS Receiver</h2>
+
+                <p class="where">UBC UAS Electrical</p>
+
+                <p>
+                    I am developing a compact, 5 V ExpressLRS receiver
+                    for UBC Uncrewed Aircraft Systems, with adjustable
+                    RF transmit power.
+                </p>
+
+
+                <!-- System Design -->
+
+                <h3>System design</h3>
+
+                <p>
+                    I designed the schematic and PCB layout for a custom
+                    2.4 GHz RF transceiver with an external power amplifier
+                    targeting 1 W transmission power, negative gate-bias
+                    circuitry, power sequencing, and an onboard ESP32.
+                </p>
+
+
+                <!-- PCB Layout -->
+
+                <h3>PCB Layout</h3>
+
+                <div class="stack wide">
+
+                    <figure>
+
+                        <button
+                            type="button"
+                            class="zoombtn"
+                            aria-label="Enlarge ELRS PCB render"
+                        >
+                            <img
+                                src="images/elrs-3d.jpg"
+                                alt="3D render of the custom ELRS transceiver PCB with RF interfaces and USB-C connector"
+                            >
+                        </button>
+
+                        <figcaption>
+                            Custom ELRS transceiver PCB (click to enlarge)
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- Current Status -->
+
+                <h3>Status</h3>
+
+                <p>
+                    Schematic and PCB layout have progressed;
+                    hardware performance has not yet been validated.
+                </p>
+
+            </div>
+        </article>
+
+    </main>
+
+
+    <!-- ==================================================
+         FOOTER
+    =================================================== -->
+
+    <footer>
+
+        <div class="wrap">
+            © 2026 Annie Sun
+        </div>
+
+    </footer>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    =================================================== -->
+
+    <script src="script.js"></script>
+
 </body>
+
 </html>

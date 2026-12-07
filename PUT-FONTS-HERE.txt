@@ -1,0 +1,4 @@
+Put these three files in this folder:
+BricolageGrotesque.ttf (rename the downloaded variable font file)
+IBMPlexSans-Regular.ttf
+IBMPlexSans-Medium.ttf
